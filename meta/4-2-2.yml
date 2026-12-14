@@ -5,3 +5,12 @@ source_active_1: true
 source_organisation_1: Central Bureau of Statistics (CBS) Curaçao
 source_url_1: "https://www.cbs.cw"
 reporting_status: complete
+tags:
+  - National definition
+
+# Brief context that displays above the chart on the indicator page.
+page_content: >
+  This indicator measures the participation rate in organized learning of children
+  aged 0-3, before the official primary entry age (4 years).
+  The original indicator is defined as participation in organized learning one year
+  before the official primary entry age.
