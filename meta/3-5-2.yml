@@ -8,5 +8,15 @@ reporting_status: complete
 graph_type: bar
 tags:
   - Needs update
+  - National definition
 data_notice_class: warning
 data_notice_heading: Data update needed
+
+# Brief context that displays above the chart on the indicator page.
+page_content: >
+  This indicator measures the percentage of adults (18+) who are heavy drinkers: men who
+  drink 6 or more, or women who drink 4 or more, alcoholic consumptions during one
+  occasion per week.
+  The original indicator is defined as total alcohol consumption per capita (aged 15
+  years and older) within a calendar year, in litres of pure alcohol, so the national
+  figures are not directly comparable with the global indicator.
