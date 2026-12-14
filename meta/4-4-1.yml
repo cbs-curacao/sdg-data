@@ -1,0 +1,88 @@
+indicator_name: Proportion of youth and adults with information and communications technology (ICT) skills, by type of skill
+indicator_number: 4.4.1
+reporting_status: complete
+data_non_statistical: false
+graph_type: bar
+graph_title: Persons aged 15 and over who performed selected computer activities in the last three months, Curaçao
+data_show_map: false
+computation_units: Percentage
+
+tags:
+  - National definition
+
+# Brief context that displays above the chart on the indicator page.
+page_content: >-
+  This indicator measures the percentage of persons aged 15 and over who
+  carried out selected computer-related activities in the last three months,
+  by type of skill. The figures come from the 2025 Social Survey (Enkuesta
+  Sosial) of CBS. The survey asked about these activities only for computer
+  use (desktop, laptop or tablet), so the figures are a national proxy for the
+  UN indicator, which covers activities on any device.
+
+# Short note below the chart.
+data_footnote: >-
+  Percentage of the whole population aged 15 and over, not of computer users.
+  The CBS ICT publication reports these activities among computer users, so its
+  percentages are higher (for example, sending e-mails with attached files:
+  53.7% of computer users aged 6 and over, against 31.1% of the population
+  aged 15 and over).
+
+# National metadata
+DATA_COMP: >-
+  Numerator: weighted number of persons aged 15 and over who used a computer in
+  the last three months and reported carrying out the activity on a
+  computer in the last three months. Denominator: weighted number of
+  persons aged 15 and over who answered yes or no to the question on computer
+  use; persons who did not use a computer are included in the
+  denominator and counted as not having the skill. Persons who answered
+  "don't know" or refused, or with no answer, are excluded from the
+  denominator. Each type of skill is
+  calculated separately; a person can have more than one skill.
+
+REC_USE_LIM: >-
+  These figures depart from the UN definition in the following ways.
+  (1) Device: the UN indicator covers activities carried out on any device,
+  including smartphones. ES 2025 asked about the activities only for computer
+  use (desktop, laptop or tablet). Activities carried out only on a smartphone
+  are not counted, so the figures are likely to underestimate ICT skills,
+  especially for skills that are commonly used on smartphones (for example
+  sending e-mails with attachments or transferring files).
+  (2) Types of skill: ES 2025 covers the nine original ITU skills. The newer
+  skills in the ITU list (for example on online security, privacy settings or
+  verifying the reliability of information found online) were not asked.
+  (3) Age: the indicator covers all persons aged 15 and over, with no upper age
+  limit. ITU asks countries to cover at least ages 15 to 74, so the 65+ group is
+  included here but may be excluded in other countries' figures.
+  (4) Proxy answers: for persons aged 15 and younger, answers were given by
+  another household member (proxy interview). This applies to the
+  15-year-olds in the 15-24 age group.
+  (5) Sample survey: figures are weighted estimates and are subject to sampling
+  error, especially for small groups (for example by age group).
+
+COMPARABILITY: >-
+  ITU, the custodian agency, collects this indicator from national household
+  surveys on ICT use (series SE_ADT_ACTS). Because of the device restriction
+  described under limitations, the Curaçao figures are not fully comparable
+  with countries that measure skills on any device.
+
+FREQ_COLL: "Irregular; collected in the Social Survey (Enkuesta Sosial)."
+REL_CAL_POLICY: "Updated when a new survey with the ICT module is published."
+
+source_active_1: true
+source_organisation_1: Central Bureau of Statistics Curaçao (CBS)
+source_title_1: Social Survey (Enkuesta Sosial) 2025, ICT module
+source_url_1: https://www.cbs.cw/
+source_url_text_1: Central Bureau of Statistics Curaçao
+source_periodicity_1: Irregular
+source_geographical_coverage_1: Curaçao
+source_statistical_classification_1: Household sample survey (face-to-face CAPI interviews)
+source_other_info_1: >-
+  Fieldwork from 27 September to 1 December 2025. Target population: persons
+  living in private, non-institutional households in Curaçao. Person-level data
+  are weighted to the age and sex structure of the non-institutional population.
+source_contact_1: Central Bureau of Statistics Curaçao (CBS)
+
+un_custodian_agency: International Telecommunication Union (ITU)
+national_data_updated_date: 2026-12-14
+national_metadata_updated_date: 2026-12-14
+
