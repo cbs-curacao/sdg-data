@@ -10,5 +10,12 @@ source_url_2: "https://www.ggz.cw/"
 reporting_status: complete
 tags:
   - Needs update
+  - National definition
 data_notice_class: warning
 data_notice_heading: Data update needed
+
+# Brief context that displays above the chart on the indicator page.
+page_content: >
+  This indicator measures tuberculosis incidence per 1,000 population.
+  The original indicator is defined per 100,000 population; multiply the
+  national figures by 100 to compare them with the global indicator.
