@@ -1,1 +1,7 @@
-Year,Value
+Year,Value,Units,Series,COMMENT_OBS
+2023,408.0,Watts per capita,Installed renewable electricity-generating capacity per capita,"Wind 46.5 MW plus registered rooftop solar 16.6 MWp. Population 154,654 (CBS, average of 1 January 2023 and 2024)."
+2024,558.5,Watts per capita,Installed renewable electricity-generating capacity per capita,"Wind 69 MW plus registered rooftop solar 18.1 MWp. Population 155,967 (CBS, average of 1 January 2024 and 2025)."
+2025,562.8,Watts per capita,Installed renewable electricity-generating capacity per capita,"Wind 70 MW plus registered rooftop solar 18.4 MWp. Population 157,061 (CBS, average of 1 January 2025 and 2026). RAC Curaçao Energy Report 2025 is a draft (November 2026); value may be revised."
+2023,63.1,Megawatts,Installed renewable electricity-generating capacity,Wind 46.5 MW plus registered rooftop solar 16.6 MWp.
+2024,87.1,Megawatts,Installed renewable electricity-generating capacity,Wind 69 MW plus registered rooftop solar 18.1 MWp.
+2025,88.4,Megawatts,Installed renewable electricity-generating capacity,Wind 70 MW plus registered rooftop solar 18.4 MWp. RAC Curaçao Energy Report 2025 is a draft (November 2026); value may be revised.
