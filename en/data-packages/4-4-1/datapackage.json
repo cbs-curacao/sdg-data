@@ -12,8 +12,55 @@
         "fields": [
           {
             "name": "Year",
-            "type": "number",
+            "type": "integer",
             "title": "Year"
+          },
+          {
+            "name": "Type of skill",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Copying or moving a file or folder",
+                "Using copy and paste tools to duplicate or move information within a document",
+                "Sending e-mails with attached files",
+                "Using basic arithmetic formulae in a spreadsheet",
+                "Connecting and installing new devices",
+                "Finding, downloading, installing and configuring software",
+                "Creating electronic presentations with presentation software",
+                "Transferring files between a computer and other devices",
+                "Writing a computer program using a specialized programming language",
+                ""
+              ]
+            },
+            "title": "Type of skill"
+          },
+          {
+            "name": "Age",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "15-24",
+                "25-34",
+                "35-44",
+                "45-54",
+                "55-64",
+                "65+",
+                ""
+              ]
+            },
+            "title": "Age"
+          },
+          {
+            "name": "Gender",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Female",
+                "Male",
+                ""
+              ]
+            },
+            "title": "Gender"
           },
           {
             "name": "Value",

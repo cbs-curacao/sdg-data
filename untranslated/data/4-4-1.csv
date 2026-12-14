@@ -1,1 +1,82 @@
-Year,Value
+Year,Type of skill,Age,Gender,Value
+2025,Copying or moving a file or folder,,,21.6
+2025,Copying or moving a file or folder,,Female,21.1
+2025,Copying or moving a file or folder,,Male,22.2
+2025,Copying or moving a file or folder,15-24,,30.5
+2025,Copying or moving a file or folder,25-34,,30.3
+2025,Copying or moving a file or folder,35-44,,31.6
+2025,Copying or moving a file or folder,45-54,,28.7
+2025,Copying or moving a file or folder,55-64,,19.6
+2025,Copying or moving a file or folder,65+,,8.5
+2025,Using copy and paste tools to duplicate or move information within a document,,,18.8
+2025,Using copy and paste tools to duplicate or move information within a document,,Female,18.6
+2025,Using copy and paste tools to duplicate or move information within a document,,Male,19.1
+2025,Using copy and paste tools to duplicate or move information within a document,15-24,,23.3
+2025,Using copy and paste tools to duplicate or move information within a document,25-34,,27.4
+2025,Using copy and paste tools to duplicate or move information within a document,35-44,,27.5
+2025,Using copy and paste tools to duplicate or move information within a document,45-54,,26.7
+2025,Using copy and paste tools to duplicate or move information within a document,55-64,,16.3
+2025,Using copy and paste tools to duplicate or move information within a document,65+,,7.9
+2025,Sending e-mails with attached files,,,31.1
+2025,Sending e-mails with attached files,,Female,31.4
+2025,Sending e-mails with attached files,,Male,30.7
+2025,Sending e-mails with attached files,15-24,,38.1
+2025,Sending e-mails with attached files,25-34,,41.4
+2025,Sending e-mails with attached files,35-44,,44.3
+2025,Sending e-mails with attached files,45-54,,40.4
+2025,Sending e-mails with attached files,55-64,,29.4
+2025,Sending e-mails with attached files,65+,,15.3
+2025,Using basic arithmetic formulae in a spreadsheet,,,12.5
+2025,Using basic arithmetic formulae in a spreadsheet,,Female,12.7
+2025,Using basic arithmetic formulae in a spreadsheet,,Male,12.4
+2025,Using basic arithmetic formulae in a spreadsheet,15-24,,12.5
+2025,Using basic arithmetic formulae in a spreadsheet,25-34,,19.3
+2025,Using basic arithmetic formulae in a spreadsheet,35-44,,20.8
+2025,Using basic arithmetic formulae in a spreadsheet,45-54,,16.9
+2025,Using basic arithmetic formulae in a spreadsheet,55-64,,12.6
+2025,Using basic arithmetic formulae in a spreadsheet,65+,,4.3
+2025,Connecting and installing new devices,,,7.7
+2025,Connecting and installing new devices,,Female,6.1
+2025,Connecting and installing new devices,,Male,9.8
+2025,Connecting and installing new devices,15-24,,10.2
+2025,Connecting and installing new devices,25-34,,12.9
+2025,Connecting and installing new devices,35-44,,10.4
+2025,Connecting and installing new devices,45-54,,11.7
+2025,Connecting and installing new devices,55-64,,5.6
+2025,Connecting and installing new devices,65+,,3.1
+2025,"Finding, downloading, installing and configuring software",,,13.0
+2025,"Finding, downloading, installing and configuring software",,Female,11.3
+2025,"Finding, downloading, installing and configuring software",,Male,15.0
+2025,"Finding, downloading, installing and configuring software",15-24,,17.3
+2025,"Finding, downloading, installing and configuring software",25-34,,19.2
+2025,"Finding, downloading, installing and configuring software",35-44,,18.3
+2025,"Finding, downloading, installing and configuring software",45-54,,19.3
+2025,"Finding, downloading, installing and configuring software",55-64,,10.6
+2025,"Finding, downloading, installing and configuring software",65+,,5.1
+2025,Creating electronic presentations with presentation software,,,11.6
+2025,Creating electronic presentations with presentation software,,Female,11.1
+2025,Creating electronic presentations with presentation software,,Male,12.3
+2025,Creating electronic presentations with presentation software,15-24,,23.8
+2025,Creating electronic presentations with presentation software,25-34,,16.1
+2025,Creating electronic presentations with presentation software,35-44,,15.6
+2025,Creating electronic presentations with presentation software,45-54,,17.2
+2025,Creating electronic presentations with presentation software,55-64,,8.3
+2025,Creating electronic presentations with presentation software,65+,,3.0
+2025,Transferring files between a computer and other devices,,,11.2
+2025,Transferring files between a computer and other devices,,Female,10.5
+2025,Transferring files between a computer and other devices,,Male,12.2
+2025,Transferring files between a computer and other devices,15-24,,15.8
+2025,Transferring files between a computer and other devices,25-34,,16.2
+2025,Transferring files between a computer and other devices,35-44,,13.1
+2025,Transferring files between a computer and other devices,45-54,,14.8
+2025,Transferring files between a computer and other devices,55-64,,11.6
+2025,Transferring files between a computer and other devices,65+,,5.0
+2025,Writing a computer program using a specialized programming language,,,4.7
+2025,Writing a computer program using a specialized programming language,,Female,3.9
+2025,Writing a computer program using a specialized programming language,,Male,5.7
+2025,Writing a computer program using a specialized programming language,15-24,,7.3
+2025,Writing a computer program using a specialized programming language,25-34,,6.4
+2025,Writing a computer program using a specialized programming language,35-44,,5.4
+2025,Writing a computer program using a specialized programming language,45-54,,6.4
+2025,Writing a computer program using a specialized programming language,55-64,,4.0
+2025,Writing a computer program using a specialized programming language,65+,,2.3
