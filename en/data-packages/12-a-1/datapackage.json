@@ -12,8 +12,49 @@
         "fields": [
           {
             "name": "Year",
-            "type": "number",
+            "type": "integer",
             "title": "Year"
+          },
+          {
+            "name": "Series",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Installed renewable electricity-generating capacity per capita",
+                "Installed renewable electricity-generating capacity",
+                ""
+              ]
+            },
+            "title": "Series"
+          },
+          {
+            "name": "Units",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Watts per capita",
+                "Megawatts",
+                ""
+              ]
+            },
+            "title": "Units"
+          },
+          {
+            "name": "Type of renewable technology",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Wind",
+                "Solar photovoltaic",
+                ""
+              ]
+            },
+            "title": "Type of renewable technology"
+          },
+          {
+            "name": "COMMENT_OBS",
+            "type": "string",
+            "title": "COMMENT_OBS"
           },
           {
             "name": "Value",

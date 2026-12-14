@@ -1,1 +1,19 @@
-Year,Value
+Year,Series,Units,Type of renewable technology,COMMENT_OBS,Value
+2023,Installed renewable electricity-generating capacity per capita,Watts per capita,,"Wind 46.5 MW plus registered rooftop solar 16.6 MWp. Population 154,654 (CBS, average of 1 January 2023 and 2024).",408.0
+2023,Installed renewable electricity-generating capacity per capita,Watts per capita,Wind,,300.7
+2023,Installed renewable electricity-generating capacity per capita,Watts per capita,Solar photovoltaic,,107.3
+2024,Installed renewable electricity-generating capacity per capita,Watts per capita,,"Wind 69 MW plus registered rooftop solar 18.1 MWp. Population 155,967 (CBS, average of 1 January 2024 and 2025).",558.5
+2024,Installed renewable electricity-generating capacity per capita,Watts per capita,Wind,,442.4
+2024,Installed renewable electricity-generating capacity per capita,Watts per capita,Solar photovoltaic,,116.1
+2025,Installed renewable electricity-generating capacity per capita,Watts per capita,,"Wind 70 MW plus registered rooftop solar 18.4 MWp. Population 157,061 (CBS, average of 1 January 2025 and 2026). RAC Curaçao Energy Report 2025 is a draft (November 2026); value may be revised.",562.8
+2025,Installed renewable electricity-generating capacity per capita,Watts per capita,Wind,,445.7
+2025,Installed renewable electricity-generating capacity per capita,Watts per capita,Solar photovoltaic,,117.2
+2023,Installed renewable electricity-generating capacity,Megawatts,,Wind 46.5 MW plus registered rooftop solar 16.6 MWp.,63.1
+2023,Installed renewable electricity-generating capacity,Megawatts,Wind,Three wind parks.,46.5
+2023,Installed renewable electricity-generating capacity,Megawatts,Solar photovoltaic,"Registered rooftop solar PV (RAC solar register) at 31 October 2023, in MWp (DC).",16.6
+2024,Installed renewable electricity-generating capacity,Megawatts,,Wind 69 MW plus registered rooftop solar 18.1 MWp.,87.1
+2024,Installed renewable electricity-generating capacity,Megawatts,Wind,"Includes the fourth wind park (Koraal Tabak), in operation from the fourth quarter of 2024.",69.0
+2024,Installed renewable electricity-generating capacity,Megawatts,Solar photovoltaic,"Registered rooftop solar PV at 31 October 2024, in MWp (DC). RAC 2024 report gives 18.2 MWp.",18.1
+2025,Installed renewable electricity-generating capacity,Megawatts,,Wind 70 MW plus registered rooftop solar 18.4 MWp. RAC Curaçao Energy Report 2025 is a draft (November 2026); value may be revised.,88.4
+2025,Installed renewable electricity-generating capacity,Megawatts,Wind,Four wind parks.,70.0
+2025,Installed renewable electricity-generating capacity,Megawatts,Solar photovoltaic,"Registered rooftop solar PV at 31 October 2025, in MWp (DC). Aqualectra estimates about 30 MW including unregistered systems.",18.4
