@@ -5,3 +5,19 @@ source_active_1: true
 source_organisation_1: Central Bureau of Statistics (CBS) Curaçao
 source_url_1: "https://www.cbs.cw/labour"
 reporting_status: complete
+
+# Brief context that displays above the chart on the indicator page.
+page_content: >
+  This indicator measures the share of the labour force (persons aged 15 and older who are
+  employed or actively looking for work) that is unemployed.
+  Figures for 2014 to 2020, 2022 and 2024 come from the Labour Force Survey (LFS).
+  Figures for 2023 come from the Census 2023, which covered private households only.
+  Because the census and the LFS differ in method and timing, 2023 is not fully comparable
+  with the surrounding LFS years. No data are available for 2021.
+  Unemployment by disability status is only available for 2023, from the census.
+
+# Short note below the chart.
+data_footnote: >
+  2023: Census 2023 (private households). Other years: Labour Force Survey. No data for 2021.
+  Disability status available for 2023 only; persons with unknown disability status are excluded
+  from that breakdown.
