@@ -1169,6 +1169,18 @@
             "title": "Sex"
           },
           {
+            "name": "Disability status",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Persons without disabilities",
+                "Persons with disabilities",
+                ""
+              ]
+            },
+            "title": "Disability status"
+          },
+          {
             "name": "Value",
             "type": "number",
             "title": "Value"

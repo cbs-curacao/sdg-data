@@ -13,7 +13,7 @@ Indicator,Disaggregations,Number of disaggregations
 #7-b-1,Type of renewable technology,1
 #8-3-1,"Gender, Sector",2
 #8-5-1,"Age, Gender",2
-#8-5-2,"Sex, Age group",2
+#8-5-2,"Sex, Age group, Disability status",3
 #8-6-1,"Age, Gender",2
 #8-7-1,Gender,1
 #8-9-2,Gender,1

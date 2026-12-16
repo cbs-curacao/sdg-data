@@ -41,6 +41,17 @@
             }
           },
           {
+            "name": "Disability status",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Persons without disabilities",
+                "Persons with disabilities",
+                ""
+              ]
+            }
+          },
+          {
             "name": "Value",
             "type": "number"
           }
