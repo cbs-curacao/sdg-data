@@ -14,47 +14,37 @@ tags:
 page_content: >-
   This indicator measures the percentage of persons aged 6 and over who used the
   internet in the last three months. In 2025, 77.0% of persons aged 6 and
-  over used the internet, against 68.2% in 2017 (+8.8 percentage points).
-  The 2025 figure comes from the Social Survey (Enkuesta Sosial) 2025 and the
-  2017 figure from the CBS ICT and Media Survey 2017.
+  over used the internet. The figure comes from the Social Survey (Enkuesta
+  Sosial) 2025.
 
 # Short note below the chart.
 data_footnote: >-
-  Persons aged 6 and over. 2017: ICT and Media Survey 2017; 2025: Social Survey
-  (Enkuesta Sosial) 2025. The two surveys differ in design and questionnaire, so
-  the change between 2017 and 2025 is indicative.
+  Persons aged 6 and over. Source: Social Survey (Enkuesta Sosial) 2025.
 
 # National metadata
 DATA_COMP: >-
   Numerator: weighted number of persons aged 6 and over who used the internet in
   the last three months. Denominator:
-  weighted number of persons aged 6 and over. In 2025 (question Q155), persons
-  who answered "don't know" or refused, or with no answer, are excluded from the
-  denominator; unweighted base: 3,622 persons. The 2017 values are taken from
-  the published CBS tables on media and internet use by age and sex (ICT and
-  Media Survey 2017), not recalculated from microdata. The 2025 figures use the
-  same age groups as the 2017 tables (6-14 to 65-74, and 75+).
+  weighted number of persons aged 6 and over. Persons who answered (question
+  Q155) "don't know" or refused, or with no answer, are excluded from the
+  denominator; unweighted base: 3,622 persons. Age groups: 6-14, 15-24, 25-34,
+  35-44, 45-54, 55-64, 65-74 and 75+.
 
 REC_USE_LIM: >-
   (1) Age: the indicator covers all persons aged 6 and over. ITU has no fixed
   age scope and countries use different minimum ages (often 15 to 74 as the
   minimum), so figures for other countries may refer to a different population.
-  (2) Change over time: 2017 and 2025 come from different surveys (a dedicated
-  ICT and Media Survey in 2017 and the multi-topic Social Survey in 2025), with
-  differences in sample design, weighting and question wording. The change
-  between the two years should be read as indicative.
-  (3) Proxy answers: in ES 2025, answers for persons aged 15 and younger were
+  (2) Proxy answers: in ES 2025, answers for persons aged 15 and younger were
   given by another household member (proxy interview).
-  (4) Sample survey: figures are weighted estimates and are subject to sampling
+  (3) Sample survey: figures are weighted estimates and are subject to sampling
   error, especially for small groups (for example the 75+ age group).
 
 COMPARABILITY: >-
   ITU, the custodian agency, publishes this indicator for Curaçao in the UN SDG
-  Global Database and the ITU DataHub. The latest ITU value for Curaçao is
-  68.1% for 2017, close to the CBS 2017 value of 68.2%. The 2025 value
-  has not yet been published by ITU.
+  Global Database and the ITU DataHub. The 2025 value has not yet been published
+  by ITU.
 
-FREQ_COLL: "Irregular; household surveys with an ICT module (2017, 2025)."
+FREQ_COLL: "Irregular; household surveys with an ICT module."
 REL_CAL_POLICY: "Updated when a new survey with the ICT module is published."
 
 source_active_1: true
@@ -69,18 +59,7 @@ source_other_info_1: >-
   Fieldwork from 27 September to 1 December 2025. Target population: persons
   living in private, non-institutional households in Curaçao. Person-level data
   are weighted to the age and sex structure of the non-institutional population.
-  Used for 2025.
 source_contact_1: Central Bureau of Statistics Curaçao (CBS)
 
-source_active_2: true
-source_organisation_2: Central Bureau of Statistics Curaçao (CBS)
-source_title_2: ICT and Media Survey 2017, published tables on media and internet use by age and sex
-source_url_2: https://www.cbs.cw/
-source_url_text_2: Central Bureau of Statistics Curaçao
-source_geographical_coverage_2: Curaçao
-source_statistical_classification_2: Household sample survey
-source_other_info_2: Used for 2017.
-
-national_data_updated_date: 2026-12-16
-national_metadata_updated_date: 2026-12-16
-
+national_data_updated_date: 2026-12-18
+national_metadata_updated_date: 2026-12-18
