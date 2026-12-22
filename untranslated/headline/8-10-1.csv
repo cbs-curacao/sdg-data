@@ -1,1 +1,11 @@
-Year,Value
+Year,Value,Units,Series,COMMENT_OBS
+2015,103.8,"Per 100,000 adults","Automated teller machines (ATMs) per 100,000 adults","133 ATMs. Population aged 15 and over: 128,184 (CBS, average of 1 January 2015 and 2016)."
+2016,105.4,"Per 100,000 adults","Automated teller machines (ATMs) per 100,000 adults","137 ATMs. Population aged 15 and over: 130,016 (CBS, average of 1 January 2016 and 2017)."
+2017,101.5,"Per 100,000 adults","Automated teller machines (ATMs) per 100,000 adults","133 ATMs. Population aged 15 and over: 131,004 (CBS, average of 1 January 2017 and 2018)."
+2018,100.9,"Per 100,000 adults","Automated teller machines (ATMs) per 100,000 adults","132 ATMs. Population aged 15 and over: 130,867 (CBS, average of 1 January 2018 and 2019)."
+2019,93.2,"Per 100,000 adults","Automated teller machines (ATMs) per 100,000 adults","121 ATMs. Population aged 15 and over: 129,811 (CBS, average of 1 January 2019 and 2020)."
+2020,94.8,"Per 100,000 adults","Automated teller machines (ATMs) per 100,000 adults","122 ATMs. Population aged 15 and over: 128,747 (CBS, average of 1 January 2020 and 2021)."
+2021,96.8,"Per 100,000 adults","Automated teller machines (ATMs) per 100,000 adults","124 ATMs. Population aged 15 and over: 128,055 (CBS, average of 1 January 2021 and 2022)."
+2022,96.8,"Per 100,000 adults","Automated teller machines (ATMs) per 100,000 adults","124 ATMs. Population aged 15 and over: 128,086 (CBS, average of 1 January 2022 and 2023)."
+2023,94.7,"Per 100,000 adults","Automated teller machines (ATMs) per 100,000 adults","124 ATMs. Population aged 15 and over: 131,002 (CBS, average of 1 January 2023 and 2024). The general ATM row in the same CBCS table gives 105; to be confirmed with CBCS. The lower rate than in 2022 comes from the population figures, not from the number of ATMs."
+2024,94.1,"Per 100,000 adults","Automated teller machines (ATMs) per 100,000 adults","126 ATMs. Population aged 15 and over: 133,912 (CBS, average of 1 January 2024 and 2025). The general ATM row in the same CBCS table gives 108; to be confirmed with CBCS."
