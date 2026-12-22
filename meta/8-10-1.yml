@@ -1,0 +1,88 @@
+indicator_name: (a) Number of commercial bank branches per 100,000 adults and (b) number of automated teller machines (ATMs) per 100,000 adults
+indicator_number: 8.10.1
+reporting_status: complete
+data_non_statistical: false
+national_indicator_available: Automated teller machines (ATMs) of commercial banks per 100,000 adults, Curaçao
+graph_type: line
+graph_title: Automated teller machines (ATMs) per 100,000 adults, Curaçao
+data_show_map: false
+computation_units: Number per 100,000 adults
+
+# Banner above the chart. Remove it once the branches component is added.
+data_notice_class: warning
+data_notice_heading: Partial data
+data_notice_text: >-
+  This indicator has two components. Only component (b), ATMs per 100,000 adults,
+  is available. Component (a), commercial bank branches per 100,000 adults, is not
+  yet reported because the published number of branches covers Curaçao and Sint
+  Maarten together. The ATM figures for 2023 and 2024 are provisional.
+
+# Brief context that displays above the chart on the indicator page.
+page_content: >-
+  This indicator measures access to banking services through the number of ATMs
+  for every 100,000 persons aged 15 and over. In 2024, there were 126 ATMs in
+  Curaçao, or 94.1 for every 100,000 adults, compared with 103.8 in 2015.
+
+# Short note below the chart.
+data_footnote: >-
+  ATMs of commercial banks with a cash withdrawal function, divided by the average
+  CBS population aged 15 and over. The lower value in 2023 comes from the
+  population figures: the number of ATMs did not change. Sources: Centrale Bank
+  van Curaçao en Sint Maarten (CBCS) and CBS Curaçao.
+
+# National metadata
+DATA_COMP: >-
+  Numerator: number of ATMs with a cash withdrawal function located in Curaçao, as
+  reported by the commercial banks to CBCS. Denominator: average population aged 15
+  and over, calculated as the mean of the CBS population on 1 January of that year
+  and of the following year. Value = number of ATMs / average population aged 15
+  and over x 100,000.
+  Number of ATMs: 133 (2015), 137 (2016), 133 (2017), 132 (2018), 121 (2019),
+  122 (2020), 124 (2021), 124 (2022), 124 (2023) and 126 (2024). Where CBCS
+  publications differ, the most recent edition is used.
+
+REC_USE_LIM: >-
+  (1) Branches: component (a) is not reported. CBCS publishes the number of
+  branches for the monetary union of Curaçao and Sint Maarten only.
+  (2) ATM figures for 2023 and 2024: the CBCS table for Curaçao gives a lower number
+  in its general ATM row (105 and 108) than in the row for ATMs with a cash
+  withdrawal function (124 and 126). The second row is used because it agrees with
+  the CBCS totals for the monetary union (166 and 165) after subtracting Sint
+  Maarten (42 and 39). The figures are provisional until CBCS confirms them.
+  (3) Coverage: the figures are reported by commercial banks. The UN definition
+  covers the ATMs of all financial institutions.
+  (4) Population: the CBS figures for 2021 to 2023 were recalculated after the 2023
+  Census. The population aged 15 and over rises from 128,506 on 1 January 2023 to
+  133,497 on 1 January 2024, while the total population rises by 2,331. This lowers
+  the values for 2023 and 2024 compared with earlier years.
+
+COMPARABILITY: >-
+  The UN SDG Global Database has no data for Curaçao for this indicator (consulted
+  on 22 December 2026). Values for other countries come from the IMF Financial
+  Access Survey, which uses a different population source.
+
+FREQ_COLL: "Annual."
+REL_CAL_POLICY: "Updated after CBCS publishes the yearly payment statistics (Yellow Book)."
+
+source_active_1: true
+source_organisation_1: Centrale Bank van Curaçao en Sint Maarten (CBCS)
+source_title_1: >-
+  Yellow Book statistics 2024, table A6 Curaçao (2018 to 2024); Detailed retail
+  payments Curaçao 2015-2020, 2016-2021 and 2017-2022 (2015 to 2017)
+source_url_1: https://www.centralbank.cw/
+source_url_text_1: Centrale Bank van Curaçao en Sint Maarten
+source_periodicity_1: Annual
+source_geographical_coverage_1: Curaçao
+source_statistical_classification_1: Administrative data reported by commercial banks
+source_active_2: true
+source_organisation_2: Central Bureau of Statistics Curaçao (CBS)
+source_title_2: Population of Curaçao on 1 January by age and sex, 2011-2026 (average of two consecutive years used as the denominator)
+source_url_2: https://www.cbs.cw/population
+source_url_text_2: CBS population statistics
+source_geographical_coverage_2: Curaçao
+
+un_custodian_agency: International Monetary Fund (IMF)
+goal_meta_link: https://unstats.un.org/sdgs/metadata/files/Metadata-08-10-01.pdf
+goal_meta_link_text: United Nations Sustainable Development Goals Metadata (PDF)
+national_data_updated_date: 2026-12-22
+national_metadata_updated_date: 2026-12-22
